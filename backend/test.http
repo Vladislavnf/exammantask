@@ -1,0 +1,24 @@
+### 1. Отримати початкові дані (зараз там пусті таски)
+GET http://localhost:5000/api/data
+
+###
+
+### 2. Створити нову картку (тест POST-запиту)
+POST http://localhost:5000/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Здати ДЗ з React",
+  "description": "Повністю покрити створення тестками, налаштувати затримку сервера",
+  "tags": ["універ", "терміново"]
+}
+
+###
+
+### 3. Оновити картку / Перемістити в архів (Замініть ID на той, що поверне запит №2)
+PATCH http://localhost:5000/api/tasks/1718000000000
+Content-Type: application/json
+
+{
+  "status": "completed"
+}
